@@ -1,0 +1,2 @@
+"""Timeframe selection panel placeholder."""
+
